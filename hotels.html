@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accommodation | CACS 2028</title>
+<meta name="description" content="Where to stay in Kaohsiung during CACS 2028.">
+<meta property="og:site_name" content="CACS 2028">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Accommodation | CACS 2028">
+<meta property="og:description" content="Where to stay in Kaohsiung during CACS 2028.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="files/icon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="draft">Draft for committee review. Not yet published; details are subject to change.</p>
+<header>
+  <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
+  <nav id="nav" aria-label="Main">
+    <div class="group">
+      <button type="button" aria-expanded="false">About</button>
+      <div>
+        <a href="about.html">About CACS 2028</a>
+        <a href="committees.html">Committees</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="group">
+      <button type="button" aria-expanded="false">Authors</button>
+      <div>
+        <a href="call-for-papers.html">Call for Papers</a>
+        <a href="submission.html">Paper Submission</a>
+        <a href="special-sessions.html">Special Sessions</a>
+      </div>
+    </div>
+    <div class="group">
+      <button type="button" aria-expanded="false">Program</button>
+      <div>
+        <a href="program.html">Conference Program</a>
+        <a href="plenary.html">Plenary Speakers</a>
+      </div>
+    </div>
+    <a href="registration.html">Registration</a>
+    <div class="group">
+      <button type="button" aria-expanded="false">Visit</button>
+      <div>
+        <a href="venue.html">Venue</a>
+        <a href="travel.html">Getting Here</a>
+        <a aria-current="page" href="hotels.html">Accommodation</a>
+        <a href="explore.html">Explore Sizihwan and Kaohsiung</a>
+      </div>
+    </div>
+    <a href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
+  </nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main" lang="en">
+<section class="title">
+  <h1>Accommodation</h1>
+  <p>Stay near the campus, in the city center, or beside the high speed rail station.</p>
+</section>
+<section class="band two">
+  <div class="prose">
+    <h2>Conference Hotels</h2>
+    <p><span class="tba">To be announced</span></p>
+
+    <h2>Choosing an Area</h2>
+    <h3>Hamasen and Yancheng</h3>
+    <p>The closest areas to the campus, around Hamasen (O1) and Yanchengpu (O2) stations. Both are old harbor neighborhoods with small hotels, cafes and the Pier-2 Art Center nearby.</p>
+    <h3>Formosa Boulevard and the City Center</h3>
+    <p>The widest choice of hotels and restaurants. The Orange Line runs from Formosa Boulevard to Hamasen without a change.</p>
+    <h3>Zuoying</h3>
+    <p>Convenient if you arrive or leave by high speed rail. To reach the campus, take the Red Line and change once.</p>
+  </div>
+  <aside class="side">
+    <h2>Find a Hotel</h2>
+    <p>The city's travel website lists licensed hotels and guesthouses in English.</p>
+    <p><a href="https://khh.travel/en/board-and-lodging/recommend-accommodation/">Hotels in Kaohsiung</a></p>
+    <h2>Getting to the Campus</h2>
+    <p><a href="travel.html#campus">Metro, bus and walking directions</a></p>
+  </aside>
+</section>
+
+</main>
+<footer>
+  <div>
+    <p class="brand">CACS 2028</p>
+    <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
+  </div>
+  <div>
+    <p><b>Organized By</b></p>
+    <p><a href="https://cacsorg.blogspot.com/">Chinese Automatic Control Society</a><br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
+  </div>
+  <div>
+    <p><b>Contact</b></p>
+    <p>Email: <a href="mailto:cacs2028@mail.nsysu.edu.tw">cacs2028@mail.nsysu.edu.tw</a><br><a href="contact.html">Contact the organizers</a></p>
+  </div>
+</footer>
+<script>
+{
+  const button = document.getElementById('menu');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Menu groups: one open at a time; Escape or a click elsewhere closes it.
+  const groups = [...document.querySelectorAll('.group > button')];
+  const openOnly = target => groups.forEach(b => b.setAttribute('aria-expanded', b === target));
+  groups.forEach(b => b.addEventListener('click', () => openOnly(b.getAttribute('aria-expanded') === 'true' ? null : b)));
+  document.addEventListener('click', e => { if (!e.target.closest('.group')) openOnly(null); });
+  document.addEventListener('keydown', e => {
+    const current = groups.find(b => b.getAttribute('aria-expanded') === 'true');
+    if (e.key === 'Escape' && current) { openOnly(null); current.focus(); }
+  });
+
+  // Home page: count down to the next important date (Taiwan time).
+  const box = document.getElementById('countdown');
+  if (box) {
+    const next = [...document.querySelectorAll('[data-date]')]
+      .map(li => ({ li, days: Math.ceil((new Date(li.dataset.date + 'T23:59:59+08:00') - Date.now()) / 864e5) }))
+      .filter(x => x.days > 0)
+      .sort((a, b) => a.days - b.days)[0];
+    if (next) {
+      box.querySelector('b').textContent = next.days;
+      box.querySelector('i').textContent = next.li.firstElementChild.textContent;
+      box.hidden = false;
+    }
+  }
+}
+</script>
+</body>
+</html>

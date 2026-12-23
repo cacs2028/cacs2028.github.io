@@ -21,13 +21,40 @@
 <header>
   <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
   <nav id="nav" aria-label="Main">
-    <a href="call-for-papers.html">Call for papers</a>
-    <a href="submission.html">Submission</a>
-    <a href="special-sessions.html">Special sessions</a>
-    <a aria-current="page" href="program.html">Program</a>
+    <div class="group">
+      <button type="button" aria-expanded="false">About</button>
+      <div>
+        <a href="about.html">About CACS 2028</a>
+        <a href="committees.html">Committees</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="group">
+      <button type="button" aria-expanded="false">Authors</button>
+      <div>
+        <a href="call-for-papers.html">Call for Papers</a>
+        <a href="submission.html">Paper Submission</a>
+        <a href="special-sessions.html">Special Sessions</a>
+      </div>
+    </div>
+    <div class="group">
+      <button type="button" aria-expanded="false">Program</button>
+      <div>
+        <a aria-current="page" href="program.html">Conference Program</a>
+        <a href="plenary.html">Plenary Speakers</a>
+      </div>
+    </div>
     <a href="registration.html">Registration</a>
-    <a href="venue.html">Venue</a>
-    <a href="committees.html">Committees</a>
+    <div class="group">
+      <button type="button" aria-expanded="false">Visit</button>
+      <div>
+        <a href="venue.html">Venue</a>
+        <a href="travel.html">Getting Here</a>
+        <a href="hotels.html">Accommodation</a>
+        <a href="explore.html">Explore Sizihwan and Kaohsiung</a>
+      </div>
+    </div>
     <a href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
   </nav>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -39,9 +66,9 @@
 </section>
 <section class="band two">
   <div class="prose">
-    <h2>Plenary speakers</h2>
-    <p><span class="tba">To be announced</span></p>
-    <h2>What to expect</h2>
+    <h2>Plenary Speakers</h2>
+    <p>The speakers will be announced on the <a href="plenary.html">plenary speakers</a> page.</p>
+    <h2>What to Expect</h2>
     <p>Recent CACS conferences ran for four days and included:</p>
     <ul>
       <li>Plenary talks</li>
@@ -54,9 +81,9 @@
     <p>The 2028 schedule will be posted here once it is set.</p>
   </div>
   <aside class="side">
-    <h2>Conference dates</h2>
+    <h2>Conference Dates</h2>
     <p>November 2028 (to be confirmed)</p>
-    <h2>Program book</h2>
+    <h2>Program Book</h2>
     <p class="later">The program will be available before the conference.</p>
   </aside>
 </section>
@@ -68,7 +95,7 @@
     <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
   </div>
   <div>
-    <p><b>Organized by</b></p>
+    <p><b>Organized By</b></p>
     <p><a href="https://cacsorg.blogspot.com/">Chinese Automatic Control Society</a><br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
   </div>
   <div>
@@ -83,6 +110,16 @@
     const open = button.getAttribute('aria-expanded') !== 'true';
     button.setAttribute('aria-expanded', open);
     document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Menu groups: one open at a time; Escape or a click elsewhere closes it.
+  const groups = [...document.querySelectorAll('.group > button')];
+  const openOnly = target => groups.forEach(b => b.setAttribute('aria-expanded', b === target));
+  groups.forEach(b => b.addEventListener('click', () => openOnly(b.getAttribute('aria-expanded') === 'true' ? null : b)));
+  document.addEventListener('click', e => { if (!e.target.closest('.group')) openOnly(null); });
+  document.addEventListener('keydown', e => {
+    const current = groups.find(b => b.getAttribute('aria-expanded') === 'true');
+    if (e.key === 'Escape' && current) { openOnly(null); current.focus(); }
   });
 
   // Home page: count down to the next important date (Taiwan time).
