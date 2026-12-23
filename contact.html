@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | CACS 2028</title>
+<meta name="description" content="How to contact the organizers of CACS 2028.">
+<meta property="og:site_name" content="CACS 2028">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | CACS 2028">
+<meta property="og:description" content="How to contact the organizers of CACS 2028.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="files/icon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="draft">Draft for committee review. Not yet published; details are subject to change.</p>
+<header>
+  <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
+  <nav id="nav" aria-label="Main">
+    <a href="call-for-papers.html">Call for papers</a>
+    <a href="submission.html">Submission</a>
+    <a href="special-sessions.html">Special sessions</a>
+    <a href="program.html">Program</a>
+    <a href="registration.html">Registration</a>
+    <a href="venue.html">Venue</a>
+    <a href="committees.html">Committees</a>
+    <a href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
+  </nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main" lang="en">
+<section class="title">
+  <h1>Contact</h1>
+  <p>Questions about papers, registration, sponsorship or travel are welcome.</p>
+</section>
+<section class="band two">
+  <div>
+    <h2>Conference secretariat</h2>
+    <p>Email: <span class="tba">To be announced</span></p>
+    <p>Telephone: <span class="tba">To be announced</span></p>
+    <p>Contact person: <span class="tba">To be announced</span></p>
+  </div>
+  <aside class="side">
+    <h2>Host university</h2>
+    <p>National Sun Yat-sen University<br>No. 70, Lienhai Rd., Gushan Dist., Kaohsiung 804, Taiwan</p>
+  </aside>
+</section>
+
+</main>
+<footer>
+  <div>
+    <p class="brand">CACS 2028</p>
+    <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
+  </div>
+  <div>
+    <p><b>Organized by</b></p>
+    <p>Chinese Automatic Control Society<br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
+  </div>
+  <div>
+    <p><b>Contact</b></p>
+    <p>Email: <span class="tba">To be announced</span><br><a href="contact.html">Contact the organizers</a></p>
+  </div>
+</footer>
+<script>
+{
+  const button = document.getElementById('menu');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Home page: count down to the next important date (Taiwan time).
+  const box = document.getElementById('countdown');
+  if (box) {
+    const next = [...document.querySelectorAll('[data-date]')]
+      .map(li => ({ li, days: Math.ceil((new Date(li.dataset.date + 'T23:59:59+08:00') - Date.now()) / 864e5) }))
+      .filter(x => x.days > 0)
+      .sort((a, b) => a.days - b.days)[0];
+    if (next) {
+      box.querySelector('b').textContent = next.days;
+      box.querySelector('i').textContent = next.li.firstElementChild.textContent;
+      box.hidden = false;
+    }
+  }
+}
+</script>
+</body>
+</html>

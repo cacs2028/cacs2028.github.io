@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>控制學門成果發表 | CACS 2028</title>
+<meta name="description" content="國科會工程處控制學門研究成果發表，與 CACS 2028 同期舉行的相關資訊。">
+<meta property="og:site_name" content="CACS 2028">
+<meta property="og:type" content="website">
+<meta property="og:title" content="控制學門成果發表 | CACS 2028">
+<meta property="og:description" content="國科會工程處控制學門研究成果發表，與 CACS 2028 同期舉行的相關資訊。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="files/icon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="draft">Draft for committee review. Not yet published; details are subject to change.</p>
+<header>
+  <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
+  <nav id="nav" aria-label="Main">
+    <a href="call-for-papers.html">Call for papers</a>
+    <a href="submission.html">Submission</a>
+    <a href="special-sessions.html">Special sessions</a>
+    <a href="program.html">Program</a>
+    <a href="registration.html">Registration</a>
+    <a href="venue.html">Venue</a>
+    <a href="committees.html">Committees</a>
+    <a aria-current="page" href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
+  </nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main" lang="zh-Hant">
+<section class="title">
+  <h1>國科會控制學門成果發表</h1>
+  <p>近年的 CACS 會議期間，均同時舉辦國科會工程處控制學門的研究成果發表。</p>
+</section>
+<section class="band two">
+  <div class="prose">
+    <h2>2028 年資訊</h2>
+    <p>發表場次、海報規格、摘要格式與上傳期限，將於確認後在此公布。</p>
+    <p>以 2022 年為例，計畫主持人須在網站上傳成果報告摘要、授權書與報名表。2028 年所需文件以正式公告為準。</p>
+    <h2>計畫主持人</h2>
+    <p>成果發表與論文投稿分開辦理。如需同時投稿會議論文，請另依<a href="submission.html">論文投稿說明（英文）</a>辦理。</p>
+  </div>
+  <aside class="side">
+    <h2>成果上傳</h2>
+    <p class="later">上傳系統尚未開放。</p>
+    <h2>聯絡方式</h2>
+    <p><a href="contact.html">聯絡大會</a></p>
+  </aside>
+</section>
+
+</main>
+<footer>
+  <div>
+    <p class="brand">CACS 2028</p>
+    <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
+  </div>
+  <div>
+    <p><b>Organized by</b></p>
+    <p>Chinese Automatic Control Society<br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
+  </div>
+  <div>
+    <p><b>Contact</b></p>
+    <p>Email: <span class="tba">To be announced</span><br><a href="contact.html">Contact the organizers</a></p>
+  </div>
+</footer>
+<script>
+{
+  const button = document.getElementById('menu');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Home page: count down to the next important date (Taiwan time).
+  const box = document.getElementById('countdown');
+  if (box) {
+    const next = [...document.querySelectorAll('[data-date]')]
+      .map(li => ({ li, days: Math.ceil((new Date(li.dataset.date + 'T23:59:59+08:00') - Date.now()) / 864e5) }))
+      .filter(x => x.days > 0)
+      .sort((a, b) => a.days - b.days)[0];
+    if (next) {
+      box.querySelector('b').textContent = next.days;
+      box.querySelector('i').textContent = next.li.firstElementChild.textContent;
+      box.hidden = false;
+    }
+  }
+}
+</script>
+</body>
+</html>

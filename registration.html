@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration | CACS 2028</title>
+<meta name="description" content="Registration categories and fees for CACS 2028.">
+<meta property="og:site_name" content="CACS 2028">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Registration | CACS 2028">
+<meta property="og:description" content="Registration categories and fees for CACS 2028.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="files/icon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="draft">Draft for committee review. Not yet published; details are subject to change.</p>
+<header>
+  <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
+  <nav id="nav" aria-label="Main">
+    <a href="call-for-papers.html">Call for papers</a>
+    <a href="submission.html">Submission</a>
+    <a href="special-sessions.html">Special sessions</a>
+    <a href="program.html">Program</a>
+    <a aria-current="page" href="registration.html">Registration</a>
+    <a href="venue.html">Venue</a>
+    <a href="committees.html">Committees</a>
+    <a href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
+  </nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main" lang="en">
+<section class="title">
+  <h1>Registration</h1>
+  <p>Fees, deadlines and the online registration link will be posted on this page.</p>
+</section>
+<section class="band two">
+  <div class="prose">
+    <h2>Fees</h2>
+    <div class="scroll"><table><thead><tr><th scope="col">Category</th><th scope="col">Early bird</th><th scope="col">Standard</th></tr></thead><tbody><tr><th scope="row">Regular</th><td><span class="tba">To be announced</span></td><td><span class="tba">To be announced</span></td></tr>
+<tr><th scope="row">Student</th><td><span class="tba">To be announced</span></td><td><span class="tba">To be announced</span></td></tr>
+<tr><th scope="row">Extra page, per page</th><td><span class="tba">To be announced</span></td><td><span class="tba">To be announced</span></td></tr>
+<tr><th scope="row">Additional paper</th><td><span class="tba">To be announced</span></td><td><span class="tba">To be announced</span></td></tr>
+<tr><th scope="row">Extra banquet ticket</th><td><span class="tba">To be announced</span></td><td><span class="tba">To be announced</span></td></tr></tbody></table></div>
+    <h2>What registration includes</h2>
+    <p><span class="tba">To be announced</span></p>
+    <h2>Registering a paper</h2>
+    <p>At recent CACS conferences, each accepted paper needed at least one regular registration, and student registration covered attendance only. The rules for 2028 will be confirmed before registration opens.</p>
+    <h2>Student rate</h2>
+    <p>Students need to show proof of current full-time status, such as a student card or a letter from their university.</p>
+    <h2>Payment</h2>
+    <p><span class="tba">To be announced</span></p>
+  </div>
+  <aside class="side">
+    <h2>Register</h2>
+    <p class="later">Online registration is not open yet.</p>
+    <h2>Questions</h2>
+    <p>Email: <span class="tba">To be announced</span></p>
+  </aside>
+</section>
+
+</main>
+<footer>
+  <div>
+    <p class="brand">CACS 2028</p>
+    <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
+  </div>
+  <div>
+    <p><b>Organized by</b></p>
+    <p>Chinese Automatic Control Society<br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
+  </div>
+  <div>
+    <p><b>Contact</b></p>
+    <p>Email: <span class="tba">To be announced</span><br><a href="contact.html">Contact the organizers</a></p>
+  </div>
+</footer>
+<script>
+{
+  const button = document.getElementById('menu');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Home page: count down to the next important date (Taiwan time).
+  const box = document.getElementById('countdown');
+  if (box) {
+    const next = [...document.querySelectorAll('[data-date]')]
+      .map(li => ({ li, days: Math.ceil((new Date(li.dataset.date + 'T23:59:59+08:00') - Date.now()) / 864e5) }))
+      .filter(x => x.days > 0)
+      .sort((a, b) => a.days - b.days)[0];
+    if (next) {
+      box.querySelector('b').textContent = next.days;
+      box.querySelector('i').textContent = next.li.firstElementChild.textContent;
+      box.hidden = false;
+    }
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call for papers | CACS 2028</title>
+<meta name="description" content="Topics of interest and important dates for CACS 2028.">
+<meta property="og:site_name" content="CACS 2028">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Call for papers | CACS 2028">
+<meta property="og:description" content="Topics of interest and important dates for CACS 2028.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="files/icon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="draft">Draft for committee review. Not yet published; details are subject to change.</p>
+<header>
+  <a class="brand" href="index.html"><img src="files/logo-cacs2028.svg" alt="" width="44" height="44">CACS 2028</a>
+  <nav id="nav" aria-label="Main">
+    <a aria-current="page" href="call-for-papers.html">Call for papers</a>
+    <a href="submission.html">Submission</a>
+    <a href="special-sessions.html">Special sessions</a>
+    <a href="program.html">Program</a>
+    <a href="registration.html">Registration</a>
+    <a href="venue.html">Venue</a>
+    <a href="committees.html">Committees</a>
+    <a href="nstc.html" lang="zh-Hant">控制學門成果發表</a>
+  </nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main" lang="en">
+<section class="title">
+  <h1>Call for papers</h1>
+  <p>Original work in automatic control and its applications is welcome from universities, research institutes and industry.</p>
+</section>
+<section class="band">
+  <h2>Topics of interest</h2>
+  <p>Topics include, but are not limited to, the following.</p>
+  <div class="topics"><section><h3>Control theory</h3><ul><li>Adaptive and optimal control</li><li>Robust control</li><li>Nonlinear control</li><li>Multivariable control</li><li>Discrete event systems</li><li>Modeling, identification and estimation</li><li>Systems theory and engineering</li></ul></section>
+<section><h3>Learning and intelligent systems</h3><ul><li>Artificial intelligence</li><li>Neural networks and deep learning</li><li>Intelligent systems</li><li>Multi-agent systems</li><li>Signal and image processing</li><li>Information management systems</li></ul></section>
+<section><h3>Robotics and vehicles</h3><ul><li>Robotic and automation systems</li><li>Human-robot collaboration</li><li>Autonomous vehicle technology</li><li>Guidance and flight control</li><li>Transportation systems</li><li>Rescue systems</li><li>Mechatronic systems</li></ul></section>
+<section><h3>Manufacturing and process</h3><ul><li>Factory and process automation</li><li>Process control</li><li>Manufacturing systems</li><li>Intelligent manufacturing</li><li>AIoT and manufacturing</li><li>SCADA and network systems</li><li>Network system integration</li><li>Flow measurement and control</li></ul></section>
+<section><h3>Networks, energy and environment</h3><ul><li>Cyber-physical systems</li><li>Networked sensor systems</li><li>Power systems control</li><li>Autonomous decentralized systems</li><li>Agricultural and bio-systems</li><li>Safety, environment and eco-systems</li></ul></section>
+<section><h3>Measurement, medicine and people</h3><ul><li>Analytical and opto-electronic measurement</li><li>Ultra-high precision measurement</li><li>Mass and force measurement</li><li>Remote sensing</li><li>Biological and physiological engineering</li><li>Integrative biophysical engineering and informatics</li><li>Electrophysiology and kinesiology</li><li>Epidemic disease control</li><li>Computer-aided diagnosis</li><li>Medical and welfare systems</li><li>Ubiquitous healthcare</li><li>Human interfaces, virtual and augmented reality</li><li>Entertainment systems</li></ul></section></div>
+</section>
+<section class="band foam two">
+  <div>
+    <h2>Important dates</h2>
+    <ul class="dates"><li><span>Special session proposals due</span><b><span class="tba">To be announced</span></b></li>
+<li><span>Paper submission deadline</span><b><span class="tba">To be announced</span></b></li>
+<li><span>Notification of acceptance</span><b><span class="tba">To be announced</span></b></li>
+<li><span>Final paper submission</span><b><span class="tba">To be announced</span></b></li>
+<li><span>Early-bird registration ends</span><b><span class="tba">To be announced</span></b></li>
+<li><span>Conference</span><b>November 2028 (to be confirmed)</b></li></ul>
+  </div>
+  <div>
+    <h2>Download and submit</h2>
+    <p class="later">A printable call for papers will be available here.</p>
+    <p><a href="submission.html">Paper types and submission instructions</a></p>
+    <p><a href="special-sessions.html">Special session proposals</a></p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div>
+    <p class="brand">CACS 2028</p>
+    <p>2028 International Automatic Control Conference<br><span lang="zh-Hant">2028 國際自動控制研討會</span></p>
+  </div>
+  <div>
+    <p><b>Organized by</b></p>
+    <p>Chinese Automatic Control Society<br><a href="https://www.nsysu.edu.tw/">National Sun Yat-sen University</a></p>
+  </div>
+  <div>
+    <p><b>Contact</b></p>
+    <p>Email: <span class="tba">To be announced</span><br><a href="contact.html">Contact the organizers</a></p>
+  </div>
+</footer>
+<script>
+{
+  const button = document.getElementById('menu');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    button.setAttribute('aria-expanded', open);
+    document.getElementById('nav').classList.toggle('open', open);
+  });
+
+  // Home page: count down to the next important date (Taiwan time).
+  const box = document.getElementById('countdown');
+  if (box) {
+    const next = [...document.querySelectorAll('[data-date]')]
+      .map(li => ({ li, days: Math.ceil((new Date(li.dataset.date + 'T23:59:59+08:00') - Date.now()) / 864e5) }))
+      .filter(x => x.days > 0)
+      .sort((a, b) => a.days - b.days)[0];
+    if (next) {
+      box.querySelector('b').textContent = next.days;
+      box.querySelector('i').textContent = next.li.firstElementChild.textContent;
+      box.hidden = false;
+    }
+  }
+}
+</script>
+</body>
+</html>
