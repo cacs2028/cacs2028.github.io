@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <title>CACS 2028</title>
+  <clipPath id="c"><circle cx="60" cy="60" r="60"/></clipPath>
+  <g clip-path="url(#c)">
+    <path fill="#f58a68" d="M0 0h120v120H0z"/>
+    <path fill="#fff" d="M83 76l3.500-37h13l3.500 37z"/>
+    <path fill="#07343e" d="M82 34h22v6H82z"/>
+    <path fill="#fff" d="M87 24h12v10H87z"/>
+    <path fill="#07343e" d="M85 25c1-10 15-10 16 0z"/>
+    <path fill="#0a4a57" d="M-4 108C9 108 12 34 26 34S40 91 51 91S62 68 71 68S81 76 90 76H124V124H-4z"/>
+    <path fill="none" stroke="#fff" stroke-width="6" d="M-4 108C9 108 12 34 26 34S40 91 51 91S62 68 71 68S81 76 90 76H124"/>
+  </g>
+</svg>
