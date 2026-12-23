@@ -48,7 +48,7 @@ nav a:hover, nav a[aria-current] { background-size: 100% 3px; }
 .hero .countdown b { font: 800 34px/1.1 "Red Hat Display", sans-serif; }
 .countdown i { font-style: normal; font-weight: 600; }
 .hero svg { width: 100%; height: max(230px, 32vw); }
-.facts { background: var(--sea); color: #fff; padding: 28px var(--gutter); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 32px; margin: -2px 0 0; position: relative; }
+.facts { background: var(--sea); color: #fff; padding: 28px var(--gutter); display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px 32px; margin: -2px 0 0; position: relative; }
 .facts dt { font-size: 15px; color: #bfe0de; }
 .facts dd { margin: 2px 0 0; font-size: 19px; font-weight: 600; line-height: 1.35; }
 
@@ -102,6 +102,9 @@ footer .tba { color: #cfe5e4; }
 .prose h2:not(:first-child) { margin-top: 44px; }
 .prose ul { list-style: disc; padding-left: 22px; margin-bottom: 16px; }
 .prose li { margin-bottom: 6px; max-width: 66ch; }
+.prose .files { list-style: none; padding: 0; margin-bottom: 20px; }
+.prose .files li { padding: 10px 0; margin: 0; border-bottom: 1px solid var(--line); }
+.files small { color: #4c656a; margin-left: 8px; }
 .side { background: var(--foam); padding: 28px; border-radius: 10px; }
 .side h2 { font-size: 22px; margin-bottom: 8px; }
 .side h2:not(:first-child) { margin-top: 28px; }
@@ -175,7 +178,6 @@ footer p { margin-bottom: 6px; }
   .title { background-image: none; }
   .two { grid-template-columns: minmax(0, 1fr); }
   .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .past { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .committees { columns: 1; }
   footer { grid-template-columns: minmax(0, 1fr); }
