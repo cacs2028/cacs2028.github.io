@@ -99,7 +99,9 @@ footer .tba { color: #cfe5e4; }
 .topics li { padding: 3px 0; }
 .committees { columns: 2; column-gap: 72px; }
 .committees section { break-inside: avoid; margin-bottom: 32px; }
-.committees h2 { font-size: 21px; margin-bottom: 6px; color: var(--sea); }
+.advisory section:not(:last-child) { margin-bottom: 44px; }
+.advisory .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 72px; }
+:is(.committees, .advisory) h2 { font-size: 21px; margin-bottom: 6px; color: var(--sea); }
 .people li { padding: 7px 0; border-bottom: 1px solid var(--line); }
 .people b { font-weight: 600; }
 .people span { display: block; font-size: 15px; color: #4c656a; }
@@ -203,6 +205,7 @@ footer p { margin-bottom: 6px; }
   .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .past { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .committees { columns: 1; }
+  .advisory .people { grid-template-columns: minmax(0, 1fr); }
   footer { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) { .sights { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
